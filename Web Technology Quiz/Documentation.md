@@ -27,18 +27,9 @@ It walks the user through four multiple-choice web-technology questions, validat
 - [Deployment](#-deployment)
 - [Testing Checklist](#-testing-checklist)
 - [Known Limitations](#-known-limitations)
-- [Contributing](#-contributing)
-- [License](#-license)
+
 
 ---
-
-## 🎬 Demo
-
-> Add a screenshot or GIF here:
->
-> ```md
-> ![Quiz screenshot](docs/screenshot.png)
-> ```
 
 **Try it locally:** open `index.html` in any modern browser — no build step, no server required.
 
